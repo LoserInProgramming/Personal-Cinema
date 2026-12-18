@@ -2,7 +2,7 @@
 
 Персональный кинотеатр для Android 9 и новее. Тестовая версия 1.0.
 
-**[Скачать APK · 14,1 МБ](https://github.com/LoserInProgramming/Personal-Cinema/releases/download/v1.0.0/Personal-Cinema.apk)** · [Все выпуски](https://github.com/LoserInProgramming/Personal-Cinema/releases)
+**[Скачать APK · 14,1 МБ](https://raw.githubusercontent.com/LoserInProgramming/Personal-Cinema/main/Personal-Cinema.apk)** · [Все выпуски](https://github.com/LoserInProgramming/Personal-Cinema/releases)
 
 Откройте скачанный файл на Android и следуйте подсказкам установщика. Для просмотра без подключения к серверу в приложение включены первая серия «Каминандес» и трейлер «Синтел».
 
